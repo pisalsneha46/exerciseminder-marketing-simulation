@@ -6,7 +6,7 @@ return on marketing investment (ROMI) at or above 2.5, using campaign A/B
 tests, weekly channel regressions and unit economics to decide what to launch
 each year.
 
-![Customers and ROMI by year](charts/customers_and_romi.png)
+![Customers and ROMI by year](customers_and_romi.png)
 
 ## Results
 | | |
@@ -34,8 +34,8 @@ a year.
 - **Growth and return conflict.** In Year 6, $5.3M of extra spend added
   136,000 customers but earned a marginal ROMI of about 0.9.
 
-![Campaign test results](charts/campaign_test_romi.png)
-![Channel coefficients](charts/channel_coefficients.png)
+![Campaign test results](campaign_test_romi.png)
+![Channel coefficients](channel_coefficients.png)
 
 ## Repository contents
 - `docs/analysis.md` full write-up: results by year, campaign and channel effectiveness, and decision approach
